@@ -1,0 +1,29 @@
+import { Header } from "@/components/header"
+import { Hero } from "@/components/hero"
+import { About } from "@/components/about"
+import { Skills } from "@/components/skills"
+import { Experience } from "@/components/experience"
+import { Projects } from "@/components/projects"
+import { Education } from "@/components/education"
+import { Contact } from "@/components/contact"
+import { Footer } from "@/components/footer"
+import { ScrollProgress } from "@/components/scroll-progress"
+
+export default function Page() {
+  return (
+    <main id="main" className="min-h-screen pt-14 md:pt-16">
+      {/* Scroll progress sits above everything */}
+      <ScrollProgress />
+      <Header />
+      <Hero />
+      {/* Sections below already use clear spacing; anchors are left as-is */}
+      <About />
+      <Skills />
+      <Experience />
+      <Projects />
+      <Education />
+      <Contact />
+      <Footer />
+    </main>
+  )
+}
