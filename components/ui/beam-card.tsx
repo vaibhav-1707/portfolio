@@ -37,7 +37,7 @@ export function BeamCard({
     >
       {/* decorative animated border */}
       <BorderBeam size={beamSize} delay={delay} colorFrom={colorFrom} colorTo={colorTo} reverse={reverse} />
-      <div className="relative z-10">{children}</div>
+      <div className="relative z-10 h-full">{children}</div>
     </div>
   )
 }
